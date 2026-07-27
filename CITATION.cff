@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: >-
+  Census-wave asymptotics for zero-group-velocity valleys in
+  anisotropic plates
+message: If you use this software, please cite the accompanying paper.
+type: software
+authors:
+  - given-names: Hao
+    family-names: Cong
+  - given-names: Tianchen
+    family-names: Sheng
+  - given-names: Yonghan
+    family-names: Li
+  - given-names: Bo
+    family-names: Zhao
+  - given-names: Weijia
+    family-names: Shi
+  - given-names: Jiaxin
+    family-names: Li
+    email: ljx_hit@hit.edu.cn
+  - given-names: Jiubin
+    family-names: Tan
+version: 1.0.0
+license: TBD
+preferred-citation:
+  type: article
+  title: >-
+    Point-source Green functions near zero-group-velocity valleys in
+    anisotropic plates: census waves, universal ring-down crossover and
+    crescent caustics
+  authors:
+    - given-names: Hao
+      family-names: Cong
+    - given-names: Tianchen
+      family-names: Sheng
+    - given-names: Yonghan
+      family-names: Li
+    - given-names: Bo
+      family-names: Zhao
+    - given-names: Weijia
+      family-names: Shi
+    - given-names: Jiaxin
+      family-names: Li
+    - given-names: Jiubin
+      family-names: Tan
+  journal: Ultrasonics
+  year: 2026
